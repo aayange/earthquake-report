@@ -53,7 +53,7 @@
     "href": "report.html#most-active-regions",
     "title": "Global Earthquake Activity",
     "section": "Most Active Regions",
-    "text": "Most Active Regions\n\nclean |&gt;\n  count(region, sort = TRUE) |&gt;\n  slice_head(n = 10) |&gt;\n  rename(Region = region, Earthquakes = n) |&gt;\n  knitr::kable()\n\n\n\n\nRegion\nEarthquakes\n\n\n\n\nIndonesia\n64\n\n\nAlaska\n50\n\n\nRussia\n34\n\n\nPapua New Guinea\n23\n\n\nTonga\n20\n\n\nVanuatu\n19\n\n\nPhilippines\n16\n\n\nJapan\n15\n\n\nNew Zealand\n14\n\n\nSolomon Islands\n14"
+    "text": "Most Active Regions\n\nclean |&gt;\n  count(region, sort = TRUE) |&gt;\n  slice_head(n = 10) |&gt;\n  rename(Region = region, Earthquakes = n) |&gt;\n  knitr::kable()\n\n\n\n\nRegion\nEarthquakes\n\n\n\n\nIndonesia\n63\n\n\nAlaska\n52\n\n\nRussia\n36\n\n\nPapua New Guinea\n24\n\n\nTonga\n21\n\n\nVanuatu\n19\n\n\nJapan\n15\n\n\nPhilippines\n15\n\n\nNew Zealand\n14\n\n\nSolomon Islands\n14"
   },
   {
     "objectID": "about.html",
