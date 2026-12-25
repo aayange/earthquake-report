@@ -18,14 +18,14 @@
     "href": "report.html#summary",
     "title": "Global Earthquake Activity",
     "section": "Summary",
-    "text": "Summary\nIn the past 30 days, USGS recorded 491 earthquakes of magnitude 4.5 or greater worldwide. The strongest was a magnitude 7.4 event near 274 km ESE of Attu Station, Alaska on November 30, 2026. The median magnitude was 4.8, and 6 earthquakes reached magnitude 6.0 or higher."
+    "text": "Summary\nIn the past 30 days, USGS recorded 487 earthquakes of magnitude 4.5 or greater worldwide. The strongest was a magnitude 7.4 event near 274 km ESE of Attu Station, Alaska on November 30, 2026. The median magnitude was 4.8, and 6 earthquakes reached magnitude 6.0 or higher."
   },
   {
     "objectID": "report.html#strongest-earthquakes",
     "href": "report.html#strongest-earthquakes",
     "title": "Global Earthquake Activity",
     "section": "Strongest Earthquakes",
-    "text": "Strongest Earthquakes\n\nclean |&gt;\n  slice_max(mag, n = 10) |&gt;\n  mutate(\n    date = format(date, \"%b %d\"),\n    depth = paste0(round(depth), \" km\"),\n    mag = round(mag, 1)\n  ) |&gt;\n  select(Date = date, Magnitude = mag, Depth = depth, Location = place) |&gt;\n  knitr::kable()\n\n\n\n\nDate\nMagnitude\nDepth\nLocation\n\n\n\n\nNov 30\n7.4\n10 km\n274 km ESE of Attu Station, Alaska\n\n\nDec 18\n7.1\n80 km\nEast of Hokkaido, Japan\n\n\nNov 30\n6.8\n127 km\n3 km S of Nueva Palestina, Mexico\n\n\nNov 28\n6.7\n191 km\n60 km NNW of Yelizovo, Russia\n\n\nDec 04\n6.4\n571 km\nFiji region\n\n\nDec 05\n6.0\n10 km\nsouthern East Pacific Rise\n\n\nDec 18\n5.9\n104 km\n76 km SSW of Ende, Indonesia\n\n\nDec 09\n5.9\n10 km\nwestern Indian-Antarctic Ridge\n\n\nNov 25\n5.9\n10 km\nBalleny Islands region\n\n\nDec 20\n5.8\n10 km\nSouth Sandwich Islands region\n\n\nDec 19\n5.8\n10 km\n34 km ESE of Erciş, Turkey\n\n\nNov 30\n5.8\n10 km\n282 km ESE of Attu Station, Alaska"
+    "text": "Strongest Earthquakes\n\nclean |&gt;\n  slice_max(mag, n = 10) |&gt;\n  mutate(\n    date = format(date, \"%b %d\"),\n    depth = paste0(round(depth), \" km\"),\n    mag = round(mag, 1)\n  ) |&gt;\n  select(Date = date, Magnitude = mag, Depth = depth, Location = place) |&gt;\n  knitr::kable()\n\n\n\n\nDate\nMagnitude\nDepth\nLocation\n\n\n\n\nNov 30\n7.4\n10 km\n274 km ESE of Attu Station, Alaska\n\n\nDec 18\n7.1\n80 km\nEast of Hokkaido, Japan\n\n\nNov 30\n6.8\n127 km\n3 km S of Nueva Palestina, Mexico\n\n\nNov 28\n6.7\n191 km\n60 km NNW of Yelizovo, Russia\n\n\nDec 04\n6.4\n571 km\nFiji region\n\n\nDec 05\n6.0\n10 km\nsouthern East Pacific Rise\n\n\nDec 18\n5.9\n104 km\n76 km SSW of Ende, Indonesia\n\n\nDec 09\n5.9\n10 km\nwestern Indian-Antarctic Ridge\n\n\nDec 20\n5.8\n10 km\nSouth Sandwich Islands region\n\n\nDec 19\n5.8\n10 km\n34 km ESE of Erciş, Turkey\n\n\nNov 30\n5.8\n10 km\n282 km ESE of Attu Station, Alaska"
   },
   {
     "objectID": "report.html#earthquakes-over-time",
@@ -53,7 +53,7 @@
     "href": "report.html#most-active-regions",
     "title": "Global Earthquake Activity",
     "section": "Most Active Regions",
-    "text": "Most Active Regions\n\nclean |&gt;\n  count(region, sort = TRUE) |&gt;\n  slice_head(n = 10) |&gt;\n  rename(Region = region, Earthquakes = n) |&gt;\n  knitr::kable()\n\n\n\n\nRegion\nEarthquakes\n\n\n\n\nIndonesia\n60\n\n\nAlaska\n52\n\n\nRussia\n34\n\n\nPapua New Guinea\n23\n\n\nTonga\n22\n\n\nVanuatu\n18\n\n\nPhilippines\n17\n\n\nJapan\n16\n\n\nNew Zealand\n15\n\n\nSolomon Islands\n14"
+    "text": "Most Active Regions\n\nclean |&gt;\n  count(region, sort = TRUE) |&gt;\n  slice_head(n = 10) |&gt;\n  rename(Region = region, Earthquakes = n) |&gt;\n  knitr::kable()\n\n\n\n\nRegion\nEarthquakes\n\n\n\n\nIndonesia\n59\n\n\nAlaska\n52\n\n\nRussia\n34\n\n\nTonga\n23\n\n\nPapua New Guinea\n21\n\n\nVanuatu\n18\n\n\nJapan\n17\n\n\nPhilippines\n16\n\n\nSolomon Islands\n15\n\n\nChile\n13"
   },
   {
     "objectID": "about.html",
